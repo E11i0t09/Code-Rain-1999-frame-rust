@@ -1,0 +1,21 @@
+Code Rain 1999
+(c) 2026 E11iot - License: CC BY-NC-ND 4.0
+
+You may use the work and share it unchanged (copy, redistribute) in any medium or format.
+
+Under these terms:
+- Attribution: keep "Code Rain 1999 by E11iot", a link to the license and this file.
+- NonCommercial: no selling, no use for commercial gain.
+- NoDerivatives: modified versions may not be published or shared.
+
+Credits
+- Character inventory: Carl Newton, https://carlnewton.github.io/digital-rain-analysis
+- Cell model, timing and "Authentic" palette: https://matrix.watch
+- Glyphs rendered from Noto Sans JP Bold (SIL OFL 1.1) and DejaVu Sans Mono Bold (Bitstream Vera license);
+  these fonts keep their own licenses.
+
+Non-commercial fan tribute. Not affiliated with or endorsed by Warner Bros. or any other rights holder.
+No film footage, logos or original assets are included.
+
+Summary: https://creativecommons.org/licenses/by-nc-nd/4.0/
+Legal code: https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode.en
